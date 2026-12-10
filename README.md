@@ -47,4 +47,4 @@ D:\SteamLibrary\steamapps\common\Casualties Unknown
 
 ## 许可
 
-未指定。使用、修改、分发请先询问作者。
+MIT License，见 [LICENSE](LICENSE)。
