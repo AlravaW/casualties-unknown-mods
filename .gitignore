@@ -1,0 +1,21 @@
+# 编译产物
+bin/
+obj/
+*.dll
+*.pdb
+
+# 打包产物
+dist/
+*.zip
+
+# 本地测试产物
+shots/
+*.bak
+*.bak*
+LogOutput.log
+
+# 编辑器
+.vs/
+.vscode/
+.idea/
+*.user
